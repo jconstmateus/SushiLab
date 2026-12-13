@@ -1,0 +1,75 @@
+{
+  "ingredientes": {
+    "proteinas": {
+      "atum": 0.5,
+      "salmão": 0.7,
+      "robalo": 0.6,
+      "surimi": 0.8,
+      "camarão": 0.7,
+      "tofu": 0.5,
+      "ovo": 0.5
+    },
+    "vegetais": {
+      "pepino": 0.1,
+      "abacate": 0.2,
+      "kanpyo": 0.3,
+      "oshinko": 0.3,
+      "shiitake": 0.4
+    },
+    "coberturas": {
+      "alga": 0.2,
+      "inari": 0.3
+    }
+  },
+  "receitas": {
+    "California Roll": {
+      "preco": 3.5,
+      "descricao": "Uramaki icónico, combina cremosidade do abacate com a frescura do pepino",
+      "proteinas": ["surimi"],
+      "vegetais": ["abacate", "pepino"],
+      "cobertura": "alga",
+      "frito": false
+    },
+    "Hot Filadélfia": {
+      "preco": 3.5,
+      "descricao": "Uramaki clássico, frito e recheado com salmão e cream cheese",
+      "proteinas": ["salmão"],
+      "vegetais": ["abacate"],
+      "cobertura": null,
+      "frito": false
+    },
+    "PokeBowl Salmão": {
+      "preco": 5.5,
+      "descricao": "Bowl com salmão fresco, arroz, edamame e manga"
+    },
+    "PokeBowl Atum": {
+      "preco": 5.0,
+      "descricao": "Bowl com atum marinado, arroz, abacate e algas"
+    },
+    "PokeBowl Vegetariano": {
+      "preco": 4.5,
+      "descricao": "Bowl vegetariano com tofu, quinoa e vegetais variados"
+    }
+  },
+  "stock": {
+    "atum": 15,
+    "salmão": 8,
+    "robalo": 10,
+    "surimi": 10,
+    "camarão": 12,
+    "tofu": 18,
+    "ovo": 18,
+    "pepino": 20,
+    "abacate": 12,
+    "kanpyo": 15,
+    "oshinko": 15,
+    "shiitake": 10,
+    "alga": 25,
+    "inari": 20,
+    "California Roll": 5,
+    "Hot Filadélfia": 3,
+    "PokeBowl Salmão": 8,
+    "PokeBowl Atum": 6,
+    "PokeBowl Vegetariano": 10
+  }
+}
