@@ -8,7 +8,7 @@ A small academic project built to practise object-oriented programming: a sushi 
 
 🚧 **Work in progress.** The code (class names, comments and UI text) is currently written in Portuguese. It is still being maintained and translated to English.
 
-**Live demo:** [add Streamlit Cloud link here]
+**Live demo:** https://sushilab.streamlit.app/
 
 ## About
 
